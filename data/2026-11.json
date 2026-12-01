@@ -2636,12 +2636,12 @@
           "name": "拼多多-水饮专卖店",
           "platform": "拼多多",
           "targetGmv": 15033.3,
-          "paymentAmount": 0,
+          "paymentAmount": 1140.8,
           "refundAmount": 0,
           "lastYearSame": 0,
-          "visitors": 0,
-          "buyers": 0,
-          "salesCount": 0,
+          "visitors": 349,
+          "buyers": 52,
+          "salesCount": 52,
           "newCustomers": 0
         },
         {
