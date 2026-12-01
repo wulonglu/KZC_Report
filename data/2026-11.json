@@ -2660,12 +2660,12 @@
           "name": "淘宝农场",
           "platform": "淘宝",
           "targetGmv": 180,
-          "paymentAmount": 0,
-          "refundAmount": 0,
+          "paymentAmount": 6763.07,
+          "refundAmount": 528.85,
           "lastYearSame": 0,
           "visitors": 0,
-          "buyers": 0,
-          "salesCount": 0,
+          "buyers": 205,
+          "salesCount": 257,
           "newCustomers": 0
         }
       ]
