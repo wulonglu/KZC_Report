@@ -2559,12 +2559,12 @@
           "name": "拼多多-劲爽专卖店",
           "platform": "拼多多",
           "targetGmv": 12719.94,
-          "paymentAmount": 0,
-          "refundAmount": 0,
+          "paymentAmount": 9463.87,
+          "refundAmount": 451.35,
           "lastYearSame": 0,
-          "visitors": 0,
-          "buyers": 0,
-          "salesCount": 0,
+          "visitors": 2725,
+          "buyers": 374,
+          "salesCount": 380,
           "newCustomers": 0
         },
         {
