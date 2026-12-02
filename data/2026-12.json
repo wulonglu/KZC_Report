@@ -1,0 +1,57 @@
+{
+  "reports": [
+    {
+      "date": "2026-12-01",
+      "stores": [
+        {
+          "name": "百事天猫旗舰店",
+          "platform": "天猫",
+          "targetGmv": 0,
+          "paymentAmount": 25780.860000000004,
+          "refundAmount": 2612.05,
+          "lastYearSame": 0,
+          "visitors": 23884,
+          "buyers": 959,
+          "salesCount": 1124,
+          "newCustomers": 546
+        },
+        {
+          "name": "佳得乐天猫旗舰店",
+          "platform": "天猫",
+          "targetGmv": 0,
+          "paymentAmount": 1188.8000000000002,
+          "refundAmount": 318.5,
+          "lastYearSame": 0,
+          "visitors": 215,
+          "buyers": 12,
+          "salesCount": 22,
+          "newCustomers": 11
+        },
+        {
+          "name": "C店-康智",
+          "platform": "C店",
+          "targetGmv": 0,
+          "paymentAmount": 149.5,
+          "refundAmount": 0.0,
+          "lastYearSame": 0,
+          "visitors": 14,
+          "buyers": 5,
+          "salesCount": 5,
+          "newCustomers": 2
+        },
+        {
+          "name": "C店-特好卖",
+          "platform": "C店",
+          "targetGmv": 0,
+          "paymentAmount": 126000.0,
+          "refundAmount": 0.0,
+          "lastYearSame": 0,
+          "visitors": 5,
+          "buyers": 1,
+          "salesCount": 6000,
+          "newCustomers": 0
+        }
+      ]
+    }
+  ]
+}
