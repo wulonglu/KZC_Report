@@ -494,7 +494,7 @@
           "platform": "C店",
           "targetGmv": 0,
           "paymentAmount": 328.9,
-          "refundAmount": 0.0,
+          "refundAmount": 0,
           "lastYearSame": 0,
           "visitors": 16,
           "buyers": 2,
@@ -506,12 +506,48 @@
           "platform": "C店",
           "targetGmv": 0,
           "paymentAmount": 29.9,
-          "refundAmount": 0.0,
+          "refundAmount": 0,
           "lastYearSame": 0,
           "visitors": 6,
           "buyers": 1,
           "salesCount": 1,
           "newCustomers": 1
+        },
+        {
+          "name": "拼多多-水饮专卖店",
+          "platform": "拼多多",
+          "targetGmv": 0,
+          "paymentAmount": 26722.85,
+          "refundAmount": 0,
+          "lastYearSame": 0,
+          "visitors": 6441,
+          "buyers": 1126,
+          "salesCount": 1149,
+          "newCustomers": 0
+        },
+        {
+          "name": "拼多多-劲爽专卖店",
+          "platform": "拼多多",
+          "targetGmv": 0,
+          "paymentAmount": 8710.38,
+          "refundAmount": 0,
+          "lastYearSame": 0,
+          "visitors": 2544,
+          "buyers": 320,
+          "salesCount": 327,
+          "newCustomers": 0
+        },
+        {
+          "name": "淘宝农场",
+          "platform": "淘宝",
+          "targetGmv": 0,
+          "paymentAmount": 0,
+          "refundAmount": 0,
+          "lastYearSame": 0,
+          "visitors": 0,
+          "buyers": 0,
+          "salesCount": 0,
+          "newCustomers": 0
         }
       ]
     }
