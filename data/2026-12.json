@@ -849,12 +849,12 @@
           "name": "拼多多-劲爽专卖店",
           "platform": "拼多多",
           "targetGmv": 0,
-          "paymentAmount": 0,
+          "paymentAmount": 5620.54,
           "refundAmount": 0,
           "lastYearSame": 0,
           "visitors": 0,
-          "buyers": 0,
-          "salesCount": 0,
+          "buyers": 222,
+          "salesCount": 228,
           "newCustomers": 0
         },
         {
