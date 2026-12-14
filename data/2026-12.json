@@ -801,13 +801,13 @@
           "name": "佳得乐天猫旗舰店",
           "platform": "天猫",
           "targetGmv": 0,
-          "paymentAmount": 24810.03,
-          "refundAmount": 2405.72,
+          "paymentAmount": 435.2,
+          "refundAmount": 107.8,
           "lastYearSame": 0,
-          "visitors": 13977,
-          "buyers": 716,
-          "salesCount": 953,
-          "newCustomers": 411
+          "visitors": 91,
+          "buyers": 8,
+          "salesCount": 8,
+          "newCustomers": 89
         },
         {
           "name": "C店-康智",
@@ -829,6 +829,42 @@
           "refundAmount": 0,
           "lastYearSame": 0,
           "visitors": 7,
+          "buyers": 0,
+          "salesCount": 0,
+          "newCustomers": 0
+        },
+        {
+          "name": "拼多多-水饮专卖店",
+          "platform": "拼多多",
+          "targetGmv": 0,
+          "paymentAmount": 0,
+          "refundAmount": 0,
+          "lastYearSame": 0,
+          "visitors": 0,
+          "buyers": 0,
+          "salesCount": 0,
+          "newCustomers": 0
+        },
+        {
+          "name": "拼多多-劲爽专卖店",
+          "platform": "拼多多",
+          "targetGmv": 0,
+          "paymentAmount": 0,
+          "refundAmount": 0,
+          "lastYearSame": 0,
+          "visitors": 0,
+          "buyers": 0,
+          "salesCount": 0,
+          "newCustomers": 0
+        },
+        {
+          "name": "淘宝农场",
+          "platform": "淘宝",
+          "targetGmv": 0,
+          "paymentAmount": 0,
+          "refundAmount": 0,
+          "lastYearSame": 0,
+          "visitors": 0,
           "buyers": 0,
           "salesCount": 0,
           "newCustomers": 0
