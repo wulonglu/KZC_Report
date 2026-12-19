@@ -1348,7 +1348,7 @@
           "platform": "C店",
           "targetGmv": 0,
           "paymentAmount": 59.8,
-          "refundAmount": 0,
+          "refundAmount": 0.0,
           "lastYearSame": 0,
           "visitors": 14,
           "buyers": 2,
@@ -1359,8 +1359,8 @@
           "name": "C店-特好卖",
           "platform": "C店",
           "targetGmv": 0,
-          "paymentAmount": 75300,
-          "refundAmount": 75300,
+          "paymentAmount": 75300.0,
+          "refundAmount": 75300.0,
           "lastYearSame": 0,
           "visitors": 5,
           "buyers": 1,
@@ -1402,6 +1402,23 @@
           "buyers": 0,
           "salesCount": 0,
           "newCustomers": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "stores": [
+        {
+          "name": "佳得乐天猫旗舰店",
+          "platform": "天猫",
+          "targetGmv": 0,
+          "paymentAmount": 333.4,
+          "refundAmount": 0.0,
+          "lastYearSame": 0,
+          "visitors": 58,
+          "buyers": 5,
+          "salesCount": 6,
+          "newCustomers": 3
         }
       ]
     }
