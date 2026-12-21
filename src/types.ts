@@ -38,6 +38,7 @@ export const STORES = [
   { name: 'C店-特好卖', platform: 'C店' as const },
   { name: '拼多多-水饮专卖店', platform: '拼多多' as const },
   { name: '拼多多-劲爽专卖店', platform: '拼多多' as const },
+  { name: '拼多多-百事可乐悦享专卖店', platform: '拼多多' as const },
   { name: '淘宝农场', platform: '淘宝' as const },
 ]
 
