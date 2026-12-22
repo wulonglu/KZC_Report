@@ -1895,12 +1895,12 @@
           "name": "拼多多-百事可乐悦享专卖店",
           "platform": "拼多多",
           "targetGmv": 0,
-          "paymentAmount": 0,
+          "paymentAmount": 1230.64,
           "refundAmount": 0,
           "lastYearSame": 0,
-          "visitors": 0,
-          "buyers": 0,
-          "salesCount": 0,
+          "visitors": 89,
+          "buyers": 21,
+          "salesCount": 21,
           "newCustomers": 0
         },
         {
