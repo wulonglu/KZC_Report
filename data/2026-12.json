@@ -2287,12 +2287,12 @@
           "name": "拼多多-劲爽专卖店",
           "platform": "拼多多",
           "targetGmv": 8022.69,
-          "paymentAmount": 0,
+          "paymentAmount": 8523.99,
           "refundAmount": 0,
           "lastYearSame": 0,
           "visitors": 0,
-          "buyers": 0,
-          "salesCount": 0,
+          "buyers": 300,
+          "salesCount": 308,
           "newCustomers": 0
         },
         {
